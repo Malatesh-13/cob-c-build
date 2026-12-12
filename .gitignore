@@ -1,0 +1,5 @@
+build/
+cob
+*.o
+*.exe
+*.out
